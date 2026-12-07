@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+.myenv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & Credentials
+.env
+*.env
+
+# OS & Office Temporary Files
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Course Lecture PDFs, Archives & Large Draft Docs (keep notebooks, code, docs clean)
+*.rar
+*.zip
+*.pdf
+*.docx
+*.tex
+*_files/
+Colab_files/
